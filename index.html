@@ -21,7 +21,10 @@
       "scripts/serve.py",
       "scripts/create_users.py"
     ],
-    "note": "TEAM_ROLES assigns this API/sign-in work to Uday. Branch mapping comes from the archived team branch instructions; branch presence does not prove individual authorship."
+    "note": "TEAM_ROLES assigns this API/sign-in work to Uday. Branch mapping comes from the archived team branch instructions; branch presence does not prove individual authorship.",
+    "branch_ahead": 0,
+    "branch_behind": 42,
+    "branch_relation": "0 ahead; included in main (42 behind)"
   },
   {
     "id": "uday-insight-context",
@@ -32,7 +35,10 @@
     "files": [
       "src/prana/insight/context_linker.py"
     ],
-    "note": "One focused insight task: links history, notes, medication, family history, labs, and symptoms with timing relative to the pattern."
+    "note": "One focused insight task: links history, notes, medication, family history, labs, and symptoms with timing relative to the pattern.",
+    "branch_ahead": 0,
+    "branch_behind": 41,
+    "branch_relation": "0 ahead; included in main (41 behind)"
   },
   {
     "id": "uday-insight-evidence",
@@ -43,7 +49,10 @@
     "files": [
       "src/prana/insight/evidence.py"
     ],
-    "note": "Separate output stage; preserves evidence supporting a scenario."
+    "note": "Separate output stage; preserves evidence supporting a scenario.",
+    "branch_ahead": 0,
+    "branch_behind": 41,
+    "branch_relation": "0 ahead; included in main (41 behind)"
   },
   {
     "id": "uday-insight-explain",
@@ -54,7 +63,10 @@
     "files": [
       "src/prana/insight/explainer.py"
     ],
-    "note": "Separate explanation stage that consumes analysis results and context."
+    "note": "Separate explanation stage that consumes analysis results and context.",
+    "branch_ahead": 0,
+    "branch_behind": 41,
+    "branch_relation": "0 ahead; included in main (41 behind)"
   },
   {
     "id": "uday-insight-missing",
@@ -65,7 +77,10 @@
     "files": [
       "src/prana/insight/missing_data.py"
     ],
-    "note": "Distinct missing-data output stage."
+    "note": "Distinct missing-data output stage.",
+    "branch_ahead": 0,
+    "branch_behind": 41,
+    "branch_relation": "0 ahead; included in main (41 behind)"
   },
   {
     "id": "uday-insight-pipeline",
@@ -77,41 +92,53 @@
       "src/prana/insight/pipeline.py",
       "src/prana/insight/__init__.py"
     ],
-    "note": "Integration task calling analysis, context, evidence, explanation, and missing-data components."
+    "note": "Integration task calling analysis, context, evidence, explanation, and missing-data components.",
+    "branch_ahead": 0,
+    "branch_behind": 41,
+    "branch_relation": "0 ahead; included in main (41 behind)"
   },
   {
     "id": "uday-qa-fixtures",
     "owner": "Uday Kumar Reddy Yarradoddi",
     "task": "Shared QA fixtures and API behavior checks",
     "branch": "fix/restore-ci-files",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "tests/conftest.py",
       "tests/test_api.py"
     ],
-    "note": "TEAM_ROLES assigns QA automation to Uday. Current project-state notes place restoration work on this branch; status is a workflow estimate."
+    "note": "TEAM_ROLES assigns QA automation to Uday. Current project-state notes place restoration work on this branch; status is a workflow estimate. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 14,
+    "branch_relation": "0 ahead; included in main (14 behind)"
   },
   {
     "id": "uday-qa-security",
     "owner": "Uday Kumar Reddy Yarradoddi",
     "task": "Security regression checks",
     "branch": "fix/restore-ci-files",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "tests/test_security.py"
     ],
-    "note": "Focused security test task, separate from API behavior checks."
+    "note": "Focused security test task, separate from API behavior checks. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 14,
+    "branch_relation": "0 ahead; included in main (14 behind)"
   },
   {
     "id": "uday-qa-browser",
     "owner": "Uday Kumar Reddy Yarradoddi",
     "task": "End-to-end browser checks",
     "branch": "fix/restore-ci-files",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "tests/test_e2e.py"
     ],
-    "note": "Browser-level workflow coverage; the UI itself is assigned to Tanusree."
+    "note": "Browser-level workflow coverage; the UI itself is assigned to Tanusree. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 14,
+    "branch_relation": "0 ahead; included in main (14 behind)"
   },
   {
     "id": "uday-qa-audit",
@@ -122,7 +149,10 @@
     "files": [
       "scripts/qa_audit.py"
     ],
-    "note": "A separate audit deliverable from the unit/API/browser test suites."
+    "note": "A separate audit deliverable from the unit/API/browser test suites.",
+    "branch_ahead": 0,
+    "branch_behind": 14,
+    "branch_relation": "0 ahead; included in main (14 behind)"
   },
   {
     "id": "uday-qa-ci",
@@ -137,7 +167,10 @@
       "docs/QA_AUTOMATION.md",
       "scripts/start_demo.py"
     ],
-    "note": "Role document assigns QA and demo launcher maintenance to Uday; docs also say Sneha keeps run/QA docs current. Ownership overlap is documented, not resolved by Git authorship."
+    "note": "Role document assigns QA and demo launcher maintenance to Uday; docs also say Sneha keeps run/QA docs current. Ownership overlap is documented, not resolved by Git authorship.",
+    "branch_ahead": 0,
+    "branch_behind": 14,
+    "branch_relation": "0 ahead; included in main (14 behind)"
   },
   {
     "id": "sneha-loader",
@@ -150,7 +183,10 @@
       "src/prana/data/loader.py",
       "tests/test_loader.py"
     ],
-    "note": "Input mapping, loader implementation, and its targeted tests are kept together as this specific data-ingestion task."
+    "note": "Input mapping, loader implementation, and its targeted tests are kept together as this specific data-ingestion task.",
+    "branch_ahead": 0,
+    "branch_behind": 25,
+    "branch_relation": "0 ahead; included in main (25 behind)"
   },
   {
     "id": "sneha-timeline",
@@ -162,7 +198,10 @@
       "src/prana/data/timeline.py",
       "src/prana/data/profiling.py"
     ],
-    "note": "Separate timeline/profiling task from workbook parsing."
+    "note": "Separate timeline/profiling task from workbook parsing.",
+    "branch_ahead": 0,
+    "branch_behind": 25,
+    "branch_relation": "0 ahead; included in main (25 behind)"
   },
   {
     "id": "sneha-synthetic",
@@ -173,7 +212,10 @@
     "files": [
       "src/prana/data/generate_synthetic.py"
     ],
-    "note": "Synthetic data support is separate from real workbook ingestion."
+    "note": "Synthetic data support is separate from real workbook ingestion.",
+    "branch_ahead": 0,
+    "branch_behind": 25,
+    "branch_relation": "0 ahead; included in main (25 behind)"
   },
   {
     "id": "sneha-batch",
@@ -184,7 +226,10 @@
     "files": [
       "scripts/run_pipeline.py"
     ],
-    "note": "Batch runner writes patient insights and summary output and can save to the database."
+    "note": "Batch runner writes patient insights and summary output and can save to the database.",
+    "branch_ahead": 0,
+    "branch_behind": 25,
+    "branch_relation": "0 ahead; included in main (25 behind)"
   },
   {
     "id": "sneha-db-schema",
@@ -196,7 +241,10 @@
       "src/prana/data/db.py",
       "tests/test_db.py"
     ],
-    "note": "Database layer plus its targeted tests."
+    "note": "Database layer plus its targeted tests.",
+    "branch_ahead": 0,
+    "branch_behind": 16,
+    "branch_relation": "0 ahead; included in main (16 behind)"
   },
   {
     "id": "sneha-db-setup",
@@ -208,7 +256,10 @@
       "scripts/init_db.py",
       "scripts/pg_local.py"
     ],
-    "note": "Operational setup scripts, distinct from database persistence code."
+    "note": "Operational setup scripts, distinct from database persistence code.",
+    "branch_ahead": 0,
+    "branch_behind": 16,
+    "branch_relation": "0 ahead; included in main (16 behind)"
   },
   {
     "id": "sneha-api-payload",
@@ -219,7 +270,10 @@
     "files": [
       "src/prana/api/payload.py"
     ],
-    "note": "Data-to-API payload integration task; API server/auth are assigned to Uday in current TEAM_ROLES."
+    "note": "Data-to-API payload integration task; API server/auth are assigned to Uday in current TEAM_ROLES.",
+    "branch_ahead": 0,
+    "branch_behind": 42,
+    "branch_relation": "0 ahead; included in main (42 behind)"
   },
   {
     "id": "sneha-run-docs",
@@ -234,7 +288,10 @@
       "demo_windows.bat",
       "demo_mac_linux.sh"
     ],
-    "note": "User-facing setup/demo documentation and launch scripts."
+    "note": "User-facing setup/demo documentation and launch scripts.",
+    "branch_ahead": 0,
+    "branch_behind": 42,
+    "branch_relation": "0 ahead; included in main (42 behind)"
   },
   {
     "id": "sneha-system-docs",
@@ -247,7 +304,10 @@
       "docs/AI_AND_DATABASE.md",
       "docs/LIMITATIONS.md"
     ],
-    "note": "Three distinct documentation deliverables grouped by explanatory purpose."
+    "note": "Three distinct documentation deliverables grouped by explanatory purpose.",
+    "branch_ahead": 0,
+    "branch_behind": 42,
+    "branch_relation": "0 ahead; included in main (42 behind)"
   },
   {
     "id": "sneha-team-docs",
@@ -260,158 +320,197 @@
       "docs/TEAM_WORK_SPLIT.md",
       "docs/TEAM_GITHUB_PLAN.md"
     ],
-    "note": "These documents describe planned assignments, which are not by themselves proof of who authored each file."
+    "note": "These documents describe planned assignments, which are not by themselves proof of who authored each file.",
+    "branch_ahead": 0,
+    "branch_behind": 42,
+    "branch_relation": "0 ahead; included in main (42 behind)"
   },
   {
     "id": "sindhu-method-config",
     "owner": "Sindhu Padmaja Dudekula",
     "task": "Configure scenarios and clinical reference ranges",
     "branch": "feature/analysis",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "config/scenarios.yaml",
       "config/reference_ranges.yaml"
     ],
-    "note": "Current TEAM_ROLES assigns method/configuration to Sindhu."
+    "note": "Current TEAM_ROLES assigns method/configuration to Sindhu. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 46,
+    "branch_relation": "0 ahead; included in main (46 behind)"
   },
   {
     "id": "sindhu-baseline",
     "owner": "Sindhu Padmaja Dudekula",
     "task": "Calculate patient baselines",
     "branch": "feature/analysis",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "src/prana/analysis/baseline.py"
     ],
-    "note": "Distinct statistical baseline component."
+    "note": "Distinct statistical baseline component. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 46,
+    "branch_relation": "0 ahead; included in main (46 behind)"
   },
   {
     "id": "sindhu-patterns",
     "owner": "Sindhu Padmaja Dudekula",
     "task": "Detect multi-signal patterns",
     "branch": "feature/analysis",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "src/prana/analysis/patterns.py"
     ],
-    "note": "Pattern detection is a separate method component."
+    "note": "Pattern detection is a separate method component. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 46,
+    "branch_relation": "0 ahead; included in main (46 behind)"
   },
   {
     "id": "sindhu-reference",
     "owner": "Sindhu Padmaja Dudekula",
     "task": "Classify measurements against reference levels",
     "branch": "feature/analysis",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "src/prana/analysis/reference.py",
       "tests/test_analysis.py",
       "tests/test_reference.py"
     ],
-    "note": "Method code and focused tests; check test file ownership with the role document before claiming exclusive authorship."
+    "note": "Method code and focused tests; check test file ownership with the role document before claiming exclusive authorship. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 46,
+    "branch_relation": "0 ahead; included in main (46 behind)"
   },
   {
     "id": "sindhu-forecast",
     "owner": "Sindhu Padmaja Dudekula",
     "task": "Forecast strong measurement trends",
     "branch": "feature/analysis",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "src/prana/ai/forecast.py",
       "src/prana/ai/outlook.py"
     ],
-    "note": "TEAM_ROLES assigns both prediction files to Sindhu; forecast.py header also names Sindhu."
+    "note": "TEAM_ROLES assigns both prediction files to Sindhu; forecast.py header also names Sindhu. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 46,
+    "branch_relation": "0 ahead; included in main (46 behind)"
   },
   {
     "id": "sindhu-risk",
     "owner": "Sindhu Padmaja Dudekula",
     "task": "Calculate heart and diabetes risk scores",
     "branch": "feature/analysis",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "src/prana/ai/risk.py"
     ],
-    "note": "TEAM_ROLES assigns risk.py to Sindhu, but its source header says owner Uday, checked by Sindhu. Treat this as a documented assignment conflict, not verified sole authorship."
+    "note": "TEAM_ROLES assigns risk.py to Sindhu, but its source header says owner Uday, checked by Sindhu. Treat this as a documented assignment conflict, not verified sole authorship. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 46,
+    "branch_relation": "0 ahead; included in main (46 behind)"
   },
   {
     "id": "sindhu-recommendations",
     "owner": "Sindhu Padmaja Dudekula",
     "task": "Configure recommendation rules and wording",
     "branch": "feature/analysis",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "src/prana/ai/recommend.py",
       "config/recommendations.yaml"
     ],
-    "note": "TEAM_ROLES assigns these to Sindhu, but recommend.py source header says owner Uday. Keep the conflict visible."
+    "note": "TEAM_ROLES assigns these to Sindhu, but recommend.py source header says owner Uday. Keep the conflict visible. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 46,
+    "branch_relation": "0 ahead; included in main (46 behind)"
   },
   {
     "id": "sindhu-validation",
     "owner": "Sindhu Padmaja Dudekula",
     "task": "Run clinical rule and forecast validation",
     "branch": "feature/validation-script",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "scripts/validate.py",
       "scripts/backtest_forecast.py"
     ],
-    "note": "Validation scripts/guides are distinct from prediction implementation. Current role docs assign these to Sindhu; historical branch notes also list docs/validation under Sneha, so assignment records differ."
+    "note": "Validation scripts/guides are distinct from prediction implementation. Current role docs assign these to Sindhu; historical branch notes also list docs/validation under Sneha, so assignment records differ. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 46,
+    "branch_relation": "0 ahead; included in main (46 behind)"
   },
   {
     "id": "sindhu-tests",
     "owner": "Sindhu Padmaja Dudekula",
     "task": "Test method, insight, reference, and AI behavior",
     "branch": "feature/portal-tests-docs",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "tests/test_insight.py",
       "tests/test_ai.py"
     ],
-    "note": "test_ai.py is split by test functions across forecast/risk/suggestions and chatbot work; the file cannot be uniquely assigned based on the filename alone."
+    "note": "test_ai.py is split by test functions across forecast/risk/suggestions and chatbot work; the file cannot be uniquely assigned based on the filename alone. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 46,
+    "branch_relation": "0 ahead; included in main (46 behind)"
   },
   {
     "id": "tanusree-portal-shell",
     "owner": "Gavinnolla Tanusree Reddy",
     "task": "Build portal page shell and core client routing",
     "branch": "fix/restore-ci-files",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "web/index.html",
       "web/js/app.js",
       "web/js/ui.js"
     ],
-    "note": "UI/UX assignment from current TEAM_ROLES; branch exists but completion on main is not established in the snapshot."
+    "note": "UI/UX assignment from current TEAM_ROLES; branch exists but completion on main is not established in the snapshot. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 14,
+    "branch_relation": "0 ahead; included in main (14 behind)"
   },
   {
     "id": "tanusree-record",
     "owner": "Gavinnolla Tanusree Reddy",
     "task": "Render patient record and at-a-glance overview",
     "branch": "fix/restore-ci-files",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "web/js/record.js",
       "web/js/glance.js"
     ],
-    "note": "Separate portal page behavior from landing and account flows."
+    "note": "Separate portal page behavior from landing and account flows. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 14,
+    "branch_relation": "0 ahead; included in main (14 behind)"
   },
   {
     "id": "tanusree-outlook",
     "owner": "Gavinnolla Tanusree Reddy",
     "task": "Render trends, outlook, and method views",
     "branch": "fix/restore-ci-files",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "web/js/outlook.js",
       "web/js/charts.js",
       "web/js/method.js"
     ],
-    "note": "Presentation layer displays outputs from analytics owned by other teammates; do not claim underlying analysis calculations."
+    "note": "Presentation layer displays outputs from analytics owned by other teammates; do not claim underlying analysis calculations. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 14,
+    "branch_relation": "0 ahead; included in main (14 behind)"
   },
   {
     "id": "tanusree-account",
     "owner": "Gavinnolla Tanusree Reddy",
     "task": "Build landing, sign-in, and account experience",
     "branch": "fix/restore-ci-files",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "web/js/landing.js",
       "web/js/login.js",
@@ -421,43 +520,55 @@
       "web/js/theme-init.js",
       "web/js/hero.js"
     ],
-    "note": "UI contribution; backend authentication is assigned to Uday."
+    "note": "UI contribution; backend authentication is assigned to Uday. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 14,
+    "branch_relation": "0 ahead; included in main (14 behind)"
   },
   {
     "id": "tanusree-style",
     "owner": "Gavinnolla Tanusree Reddy",
     "task": "Implement responsive visual styles and assets",
     "branch": "fix/restore-ci-files",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "web/css/app.css",
       "web/css/theme.css",
       "web/css/landing.css",
       "web/img/"
     ],
-    "note": "Visual styling and image asset area."
+    "note": "Visual styling and image asset area. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 14,
+    "branch_relation": "0 ahead; included in main (14 behind)"
   },
   {
     "id": "tanusree-chat-ui",
     "owner": "Gavinnolla Tanusree Reddy",
     "task": "Build the patient-facing assistant panel",
     "branch": "fix/restore-ci-files",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "web/js/chat.js"
     ],
-    "note": "The panel is front end; answer generation is implemented server-side in the chat module."
+    "note": "The panel is front end; answer generation is implemented server-side in the chat module. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 14,
+    "branch_relation": "0 ahead; included in main (14 behind)"
   },
   {
     "id": "tanusree-chat-tests",
     "owner": "Gavinnolla Tanusree Reddy",
     "task": "Cover assistant safety and question flows",
     "branch": "feature/portal-tests-docs",
-    "status": "In progress",
+    "status": "Done",
     "files": [
       "tests/test_ai.py"
     ],
-    "note": "Only chatbot-related test functions are associated with Tanusree; the shared test file also contains analytics/risk tests."
+    "note": "Only chatbot-related test functions are associated with Tanusree; the shared test file also contains analytics/risk tests. Branch comparison on 2026-11-29: zero commits ahead of main, so its branch history is contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 46,
+    "branch_relation": "0 ahead; included in main (46 behind)"
   },
   {
     "id": "tanusree-usability",
@@ -466,7 +577,10 @@
     "branch": "feature/portal-tests-docs",
     "status": "Next sprint",
     "files": [],
-    "note": "TEAM_TASKS lists a 3–5 person usability study as outstanding; no completed study report appears in the archive."
+    "note": "TEAM_TASKS lists a 3–5 person usability study as outstanding; no completed study report appears in the archive.",
+    "branch_ahead": 0,
+    "branch_behind": 46,
+    "branch_relation": "0 ahead; included in main (46 behind)"
   },
   {
     "id": "tanusree-chat-engine",
@@ -478,7 +592,10 @@
       "src/prana/ai/chat.py",
       "src/prana/ai/llm.py"
     ],
-    "note": "Current TEAM_ROLES assigns conversational AI to Tanusree, but chat.py source header says Uday; llm.py header says Tanusree. Files are present in main; branch presence does not establish authorship."
+    "note": "Current TEAM_ROLES assigns conversational AI to Tanusree, but chat.py source header says Uday; llm.py header says Tanusree. Files are present in main; branch presence does not establish authorship.",
+    "branch_ahead": 0,
+    "branch_behind": 0,
+    "branch_relation": "Current main"
   },
   {
     "id": "tanusree-chat-next",
@@ -489,13 +606,16 @@
     "files": [
       "src/prana/ai/llm.py"
     ],
-    "note": "TEAM_ROLES lists a real-key check as a deliverable; no verification artifact in the ZIP establishes it was performed."
+    "note": "TEAM_ROLES lists a real-key check as a deliverable; no verification artifact in the ZIP establishes it was performed.",
+    "branch_ahead": 0,
+    "branch_behind": 46,
+    "branch_relation": "0 ahead; included in main (46 behind)"
   },
   {
     "id": "sneha-demo-slides",
     "owner": "Sneha Gunturu",
     "task": "Bring demo presentation materials up to date",
-    "branch": "docs/results-and-team",
+    "branch": "round2/risk-and-ai",
     "status": "In progress",
     "files": [
       "docs/PranaSync_Client_Presentation.pptx",
@@ -503,7 +623,10 @@
       "docs/PRESENTATION_SCRIPT_10MIN.md",
       "docs/DEMO_SCRIPT_TEAM.md"
     ],
-    "note": "These materials exist in the archive, but TEAM_TASKS says they predate document uploads, review and the clinical view and need updating."
+    "note": "These materials exist in the archive, but TEAM_TASKS says they predate document uploads, review and the clinical view and need updating. Branch comparison on 2026-11-29: 4 commits ahead and 12 behind main.",
+    "branch_ahead": 4,
+    "branch_behind": 12,
+    "branch_relation": "4 ahead / 12 behind main; reconcile"
   },
   {
     "id": "sneha-plan-doc",
@@ -514,7 +637,10 @@
     "files": [
       "docs/PLAN_AND_DISCUSSION.md"
     ],
-    "note": "Current TEAM_ROLES assigns documentation to Sneha; historical branch instructions map docs/plan-and-limits to Uday. Branch exists without completion on main confirmed."
+    "note": "Current TEAM_ROLES assigns documentation to Sneha; historical branch instructions map docs/plan-and-limits to Uday. Branch exists without completion on main confirmed. Branch comparison on 2026-11-29: 1 commit ahead and 47 behind main.",
+    "branch_ahead": 1,
+    "branch_behind": 47,
+    "branch_relation": "1 ahead / 47 behind main; reconcile"
   },
   {
     "id": "sindhu-validation-docs",
@@ -526,7 +652,10 @@
       "docs/VALIDATION.md",
       "docs/REFERENCE_VALUES.md"
     ],
-    "note": "Current TEAM_ROLES assigns these docs to Sindhu; historical branch notes list docs/validation under Sneha. The assignment differs from historical branch mapping."
+    "note": "Current TEAM_ROLES assigns these docs to Sindhu; historical branch notes list docs/validation under Sneha. The assignment differs from historical branch mapping.",
+    "branch_ahead": 0,
+    "branch_behind": 43,
+    "branch_relation": "0 ahead; included in main (43 behind)"
   },
   {
     "id": "tanusree-repo-setup",
@@ -537,14 +666,17 @@
     "files": [
       ".gitignore"
     ],
-    "note": "Historical branch notes map repository setup to Tanusree. The current role document does not separately assign the root ignore file."
+    "note": "Historical branch notes map repository setup to Tanusree. The current role document does not separately assign the root ignore file.",
+    "branch_ahead": 0,
+    "branch_behind": 44,
+    "branch_relation": "0 ahead; included in main (44 behind)"
   },
   {
     "id": "uday-api-new-surfaces",
     "owner": "Uday Kumar Reddy Yarradoddi",
     "task": "Expose account, analytics, and risk API routes",
-    "branch": "",
-    "status": "Done",
+    "branch": "round2/portal-api",
+    "status": "In progress",
     "files": [
       "src/prana/api/account_routes.py",
       "src/prana/api/analytics.py",
@@ -552,41 +684,51 @@
       "src/prana/api/risk_routes.py",
       "src/prana/api/server.py"
     ],
-    "note": "These endpoint modules are present in the archive. The final-phase role doc assigns backend and security to Uday; the ZIP does not record a branch for this expanded work."
+    "note": "These endpoint modules are present in the archive. The final-phase role doc assigns backend and security to Uday; the ZIP does not record a branch for this expanded work. Branch comparison on 2026-11-29: 2 commits ahead and 0 behind main.",
+    "branch_ahead": 2,
+    "branch_behind": 0,
+    "branch_relation": "2 ahead; not yet in main"
   },
   {
     "id": "uday-expanded-qa",
     "owner": "Uday Kumar Reddy Yarradoddi",
     "task": "Add automated coverage for expanded portal flows",
-    "branch": "",
+    "branch": "round2/portal-api",
     "status": "In progress",
     "files": [
       "tests/test_e2e.py",
       "tests/test_e2e_analytics.py",
       "tests/test_security_phase9.py",
-      "tests/test_account.py"
+      "tests/test_account.py",
+      "tests/test_analytics.py"
     ],
-    "note": "The tests are present. TEAM_TASKS says 21 tests remain skipped and calls for upload, review/correction, clinical-view, and account-edit browser coverage."
+    "note": "The tests are present. TEAM_TASKS says 21 tests remain skipped and calls for upload, review/correction, clinical-view, and account-edit browser coverage.",
+    "branch_ahead": 2,
+    "branch_behind": 0,
+    "branch_relation": "2 ahead; not yet in main"
   },
   {
     "id": "sneha-docstore",
     "owner": "Sneha Gunturu",
     "task": "Persist uploaded documents and assessment records",
-    "branch": "",
-    "status": "Done",
+    "branch": "round2/data-foundation",
+    "status": "In progress",
     "files": [
       "src/prana/data/docstore.py",
       "src/prana/ai/assessment_store.py",
       "tests/test_document_store.py",
       "tests/test_assessment_store_pg.py"
     ],
-    "note": "These storage and test files are present in the archive. The current role docs assign data and database work to Sneha; no branch is specified for this expanded phase."
+    "note": "These storage and test files are present in the archive. The current role docs assign data and database work to Sneha; no branch is specified for this expanded phase. Branch comparison on 2026-11-29: 2 commits ahead and 12 behind main.",
+    "branch_ahead": 2,
+    "branch_behind": 12,
+    "branch_relation": "2 ahead / 12 behind main; reconcile"
   },
   {
     "id": "sneha-knowledge-sources",
     "owner": "Sneha Gunturu",
     "task": "Maintain the medical knowledge source catalogue",
-    "branch": "",
+    "branch": "round2/risk-and-ai",
     "status": "In progress",
     "files": [
       "config/knowledge_sources.yaml",
@@ -596,14 +738,17 @@
       "scripts/ingest_knowledge.py",
       "tests/test_knowledge.py"
     ],
-    "note": "The source catalogue and ingestion files exist. TEAM_TASKS assigns Sneha the gap-filling and source sign-off work; clinician review and licence/date checks remain outstanding."
+    "note": "The source catalogue and ingestion files exist. TEAM_TASKS assigns Sneha the gap-filling and source sign-off work; clinician review and licence/date checks remain outstanding. Branch comparison on 2026-11-29: 4 commits ahead and 12 behind main.",
+    "branch_ahead": 4,
+    "branch_behind": 12,
+    "branch_relation": "4 ahead / 12 behind main; reconcile"
   },
   {
     "id": "sindhu-risk-model",
     "owner": "Sindhu Padmaja Dudekula",
     "task": "Build the risk model and its feature pipeline",
     "branch": "",
-    "status": "Done",
+    "status": "In progress",
     "files": [
       "src/prana/risk/features.py",
       "src/prana/risk/model.py",
@@ -613,14 +758,14 @@
       "scripts/train_risk_model.py",
       "data/risk/training_table.csv"
     ],
-    "note": "These model and training artifacts are present. Role-level assignment comes from the analytics and clinical-AI responsibility; the ZIP does not provide a branch for this phase."
+    "note": "These model and training artifacts are present. Role-level assignment comes from the analytics and clinical-AI responsibility; the ZIP does not provide a branch for this phase. The code is present in the ZIP but absent from main and from the unique-file diffs of current remote branches; branch is unrecorded."
   },
   {
     "id": "sindhu-document-extraction",
     "owner": "Sindhu Padmaja Dudekula",
     "task": "Extract and review clinical values from uploaded documents",
     "branch": "",
-    "status": "Done",
+    "status": "In progress",
     "files": [
       "src/prana/risk/extract.py",
       "src/prana/risk/extract_ai.py",
@@ -633,14 +778,14 @@
       "tests/test_ocr.py",
       "tests/test_risk_documents.py"
     ],
-    "note": "The extraction, OCR, review and evaluation artifacts are in the ZIP. TEAM_TASKS says the evaluation used synthetic layouts and still needs a broader de-identified set."
+    "note": "The extraction, OCR, review and evaluation artifacts are in the ZIP. TEAM_TASKS says the evaluation used synthetic layouts and still needs a broader de-identified set. The code is present in the ZIP but absent from main and from the unique-file diffs of current remote branches; branch is unrecorded."
   },
   {
     "id": "tanusree-ai-narrative",
     "owner": "Gavinnolla Tanusree Reddy",
     "task": "Generate checked narratives from patient facts",
     "branch": "",
-    "status": "Done",
+    "status": "In progress",
     "files": [
       "src/prana/ai/facts.py",
       "src/prana/ai/narrative.py",
@@ -649,14 +794,14 @@
       "tests/test_ai_first.py",
       "tests/test_model_router.py"
     ],
-    "note": "The Week 9 summary associates the AI-first narrative work with Tanusree. Files are present in the archive; no current branch mapping is included."
+    "note": "The Week 9 summary associates the AI-first narrative work with Tanusree. Files are present in the archive; no current branch mapping is included. The code is present in the ZIP but absent from main and from the unique-file diffs of current remote branches; branch is unrecorded."
   },
   {
     "id": "tanusree-ai-chat",
     "owner": "Gavinnolla Tanusree Reddy",
     "task": "Answer patient questions with safety checks and source facts",
     "branch": "",
-    "status": "Done",
+    "status": "In progress",
     "files": [
       "src/prana/ai/ai_chat.py",
       "src/prana/ai/chat.py",
@@ -667,14 +812,14 @@
       "tests/test_rerank.py",
       "tests/test_ai_first.py"
     ],
-    "note": "The project summary assigns conversational AI to Tanusree. A source header in chat.py names Uday, so that file's individual authorship is disputed; the archive does not map this newer work to a branch."
+    "note": "The project summary assigns conversational AI to Tanusree. A source header in chat.py names Uday, so that file's individual authorship is disputed; the archive does not map this newer work to a branch. The code is present in the ZIP but absent from main and from the unique-file diffs of current remote branches; branch is unrecorded."
   },
   {
     "id": "tanusree-medgemma",
     "owner": "Gavinnolla Tanusree Reddy",
     "task": "Connect medical-language models and explanations",
     "branch": "",
-    "status": "Done",
+    "status": "In progress",
     "files": [
       "src/prana/ai/medgemma.py",
       "src/prana/ai/medical_explain.py",
@@ -684,13 +829,13 @@
       "tests/test_medgemma.py",
       "tests/test_analytics_ai.py"
     ],
-    "note": "These AI integration files and tests are present. The project summary describes model setup as part of the AI demo; the ZIP provides no branch assignment for them."
+    "note": "These AI integration files and tests are present. The project summary describes model setup as part of the AI demo; the ZIP provides no branch assignment for them. The code is present in the ZIP but absent from main and from the unique-file diffs of current remote branches; branch is unrecorded."
   },
   {
     "id": "tanusree-analytics-ui",
     "owner": "Gavinnolla Tanusree Reddy",
     "task": "Build the analytics and clinical-facing portal views",
-    "branch": "",
+    "branch": "round2/portal-ui",
     "status": "Done",
     "files": [
       "web/js/analytics.js",
@@ -703,43 +848,48 @@
       "web/js/risk.js",
       "web/css/analytics.css",
       "web/css/hubs.css",
-      "web/css/risk.css",
-      "tests/test_analytics.py"
+      "web/css/risk.css"
     ],
-    "note": "The portal modules are present. TEAM_ROLES assigns the patient-facing experience to Tanusree; analytics values and model calculations remain Sindhu's work."
+    "note": "The portal modules are present. TEAM_ROLES assigns the patient-facing experience to Tanusree; analytics values and model calculations remain Sindhu's work. Branch comparison on 2026-11-29: 0 commits ahead and 5 behind main; branch commits are contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 5,
+    "branch_relation": "0 ahead; included in main (5 behind)"
   },
   {
     "id": "tanusree-upload-review-ui",
     "owner": "Gavinnolla Tanusree Reddy",
     "task": "Show uploaded document values for review and correction",
-    "branch": "",
+    "branch": "round2/portal-ui",
     "status": "Done",
     "files": [
       "web/js/review.js",
-      "web/js/register.js",
-      "web/js/account.js",
-      "tests/test_document_store.py",
-      "tests/test_e2e_analytics.py"
+      "web/js/register.js"
     ],
-    "note": "The UI and related tests are present. TEAM_TASKS still calls for polish, phone layout changes, and client approval, tracked as a separate open task."
+    "note": "The UI and related tests are present. TEAM_TASKS still calls for polish, phone layout changes, and client approval, tracked as a separate open task. Branch comparison on 2026-11-29: 0 commits ahead and 5 behind main; branch commits are contained in main.",
+    "branch_ahead": 0,
+    "branch_behind": 5,
+    "branch_relation": "0 ahead; included in main (5 behind)"
   },
   {
     "id": "uday-key-backup",
     "owner": "Uday Kumar Reddy Yarradoddi",
     "task": "Protect and test backup/restore of the document-store key",
-    "branch": "",
+    "branch": "round2/data-foundation",
     "status": "Next sprint",
     "files": [
       "src/prana/data/docstore.py",
       "docs/ARCHITECTURE_UPLOAD.md"
     ],
-    "note": "TEAM_TASKS says key storage, backup, and restore steps still need a decision and test. The secret key itself is intentionally not in the ZIP."
+    "note": "TEAM_TASKS says key storage, backup, and restore steps still need a decision and test. The secret key itself is intentionally not in the ZIP.",
+    "branch_ahead": 2,
+    "branch_behind": 12,
+    "branch_relation": "2 ahead / 12 behind main; reconcile"
   },
   {
     "id": "uday-security-review",
     "owner": "Uday Kumar Reddy Yarradoddi",
     "task": "Review security of admin, audit, and document endpoints",
-    "branch": "",
+    "branch": "round2/portal-api",
     "status": "Next sprint",
     "files": [
       "src/prana/api/account_routes.py",
@@ -748,26 +898,32 @@
       "src/prana/data/docstore.py",
       "docs/ARCHITECTURE_UPLOAD.md"
     ],
-    "note": "TEAM_TASKS defines this review as outstanding: threat model, audit events, rate limits, access-denial behavior, and decision about encryption at rest."
+    "note": "TEAM_TASKS defines this review as outstanding: threat model, audit events, rate limits, access-denial behavior, and decision about encryption at rest.",
+    "branch_ahead": 2,
+    "branch_behind": 0,
+    "branch_relation": "2 ahead; not yet in main"
   },
   {
     "id": "uday-extraction-privacy",
     "owner": "Uday Kumar Reddy Yarradoddi",
     "task": "Decide the privacy policy for hosted extraction AI",
-    "branch": "",
+    "branch": "round2/risk-and-ai",
     "status": "Next sprint",
     "files": [
       "src/prana/risk/extract_ai.py",
       "docs/LLM_SETUP.md",
       "docs/ARCHITECTURE_UPLOAD.md"
     ],
-    "note": "TEAM_TASKS says to document whether the hosted second reader is approved, restricted, or disabled, and validate identity removal. No decision record is present."
+    "note": "TEAM_TASKS says to document whether the hosted second reader is approved, restricted, or disabled, and validate identity removal. No decision record is present.",
+    "branch_ahead": 4,
+    "branch_behind": 12,
+    "branch_relation": "4 ahead / 12 behind main; reconcile"
   },
   {
     "id": "uday-production-databases",
     "owner": "Uday Kumar Reddy Yarradoddi",
     "task": "Define production database, backup, and restore operations",
-    "branch": "",
+    "branch": "round2/data-foundation",
     "status": "In progress",
     "files": [
       "scripts/pg_local.py",
@@ -775,13 +931,16 @@
       "src/prana/data/db.py",
       "src/prana/data/docstore.py"
     ],
-    "note": "The code and local setup exist, but TEAM_TASKS says production backups and restore across both databases remain to be completed and tested."
+    "note": "The code and local setup exist, but TEAM_TASKS says production backups and restore across both databases remain to be completed and tested. Branch comparison on 2026-11-29: 2 commits ahead and 12 behind main.",
+    "branch_ahead": 2,
+    "branch_behind": 12,
+    "branch_relation": "2 ahead / 12 behind main; reconcile"
   },
   {
     "id": "uday-upload-browser-tests",
     "owner": "Uday Kumar Reddy Yarradoddi",
     "task": "Cover upload, review, clinical tabs, and account editing in browser tests",
-    "branch": "",
+    "branch": "round2/portal-api",
     "status": "In progress",
     "files": [
       "tests/test_e2e.py",
@@ -789,19 +948,25 @@
       "tests/test_document_store.py",
       "tests/test_account.py"
     ],
-    "note": "Related test files exist, but the final task list reports skipped tests and explicitly calls for these browser flows."
+    "note": "Related test files exist, but the final task list reports skipped tests and explicitly calls for these browser flows.",
+    "branch_ahead": 2,
+    "branch_behind": 0,
+    "branch_relation": "2 ahead; not yet in main"
   },
   {
     "id": "uday-password-recovery",
     "owner": "Uday Kumar Reddy Yarradoddi",
     "task": "Add a safe account password-recovery flow",
-    "branch": "",
+    "branch": "round2/portal-api",
     "status": "Next sprint",
     "files": [
       "src/prana/api/account_routes.py",
       "tests/test_account.py"
     ],
-    "note": "TEAM_TASKS says accounts have no recovery path. A recovery mechanism and tests are not listed as complete."
+    "note": "TEAM_TASKS says accounts have no recovery path. A recovery mechanism and tests are not listed as complete.",
+    "branch_ahead": 2,
+    "branch_behind": 0,
+    "branch_relation": "2 ahead; not yet in main"
   },
   {
     "id": "tanusree-user-study",
@@ -889,7 +1054,7 @@
     "id": "sneha-data-dictionary",
     "owner": "Sneha Gunturu",
     "task": "Complete the database dictionary and diagram",
-    "branch": "",
+    "branch": "round2/risk-and-ai",
     "status": "In progress",
     "files": [
       "scripts/make_data_dictionary.py",
@@ -897,7 +1062,10 @@
       "src/prana/data/db.py",
       "src/prana/data/docstore.py"
     ],
-    "note": "The generator and dictionary exist, but TEAM_TASKS still calls for units, conversions, lifecycle, access, retention, and an ER diagram; the diagram image is absent from the archive."
+    "note": "The generator and dictionary exist, but TEAM_TASKS still calls for units, conversions, lifecycle, access, retention, and an ER diagram; the diagram image is absent from the archive. Branch comparison on 2026-11-29: 4 commits ahead and 12 behind main.",
+    "branch_ahead": 4,
+    "branch_behind": 12,
+    "branch_relation": "4 ahead / 12 behind main; reconcile"
   },
   {
     "id": "sneha-knowledge-signoff",
@@ -932,7 +1100,7 @@
     "id": "sneha-sample-documents",
     "owner": "Sneha Gunturu",
     "task": "Expand the document-layout sample set",
-    "branch": "",
+    "branch": "round2/risk-and-ai",
     "status": "In progress",
     "files": [
       "scripts/make_sample_documents.py",
@@ -940,13 +1108,16 @@
       "tests/test_extract_ai.py",
       "docs/ARCHITECTURE_UPLOAD.md"
     ],
-    "note": "Generator and tests exist, but TEAM_TASKS asks for more layouts and permitted de-identified samples; the expanded validated set is not evidenced."
+    "note": "Generator and tests exist, but TEAM_TASKS asks for more layouts and permitted de-identified samples; the expanded validated set is not evidenced. Branch comparison on 2026-11-29: 4 commits ahead and 12 behind main.",
+    "branch_ahead": 4,
+    "branch_behind": 12,
+    "branch_relation": "4 ahead / 12 behind main; reconcile"
   },
   {
     "id": "sneha-docs-update",
     "owner": "Sneha Gunturu",
     "task": "Update run and presentation materials for uploads and review",
-    "branch": "",
+    "branch": "round2/risk-and-ai",
     "status": "In progress",
     "files": [
       "README.md",
@@ -956,26 +1127,32 @@
       "docs/PRESENTATION_SCRIPT_10MIN.md",
       "docs/DEMO_SCRIPT_TEAM.md"
     ],
-    "note": "The materials are present, but TEAM_TASKS says they predate uploads, document review, clinical view, and document-store changes."
+    "note": "The materials are present, but TEAM_TASKS says they predate uploads, document review, clinical view, and document-store changes. Branch comparison on 2026-11-29: 4 commits ahead and 12 behind main.",
+    "branch_ahead": 4,
+    "branch_behind": 12,
+    "branch_relation": "4 ahead / 12 behind main; reconcile"
   },
   {
     "id": "sneha-legacy-docs",
     "owner": "Sneha Gunturu",
     "task": "Plan legacy-document migration and database/store consistency checks",
-    "branch": "",
+    "branch": "round2/data-foundation",
     "status": "Next sprint",
     "files": [
       "src/prana/data/docstore.py",
       "src/prana/data/db.py",
       "tests/test_document_store.py"
     ],
-    "note": "TEAM_TASKS calls for migration of older uploads and a consistency check; no migration/check script is present in the archive."
+    "note": "TEAM_TASKS calls for migration of older uploads and a consistency check; no migration/check script is present in the archive.",
+    "branch_ahead": 2,
+    "branch_behind": 12,
+    "branch_relation": "2 ahead / 12 behind main; reconcile"
   },
   {
     "id": "sindhu-clinical-review",
     "owner": "Sindhu Padmaja Dudekula",
     "task": "Obtain clinical review of risk parameters and wording",
-    "branch": "",
+    "branch": "round2/risk-and-ai",
     "status": "Next sprint",
     "files": [
       "src/prana/risk/params.py",
@@ -985,7 +1162,10 @@
       "config/recommendations.yaml",
       "docs/RISK_MODEL_AND_UPLOADS.md"
     ],
-    "note": "TEAM_TASKS says clinician review and a signed note are outstanding. Do not present the model as clinically validated."
+    "note": "TEAM_TASKS says clinician review and a signed note are outstanding. Do not present the model as clinically validated.",
+    "branch_ahead": 4,
+    "branch_behind": 12,
+    "branch_relation": "4 ahead / 12 behind main; reconcile"
   },
   {
     "id": "sindhu-finetune-evaluation",
@@ -1049,19 +1229,45 @@
     "id": "sindhu-clinical-view-review",
     "owner": "Sindhu Padmaja Dudekula",
     "task": "Collect clinician feedback on the clinical view",
-    "branch": "",
+    "branch": "round2/risk-and-ai",
     "status": "Next sprint",
     "files": [
       "web/js/clinical.js",
       "web/js/analytics.js",
       "docs/TEAM_TASKS.md"
     ],
-    "note": "The clinical view exists, but TEAM_TASKS says clinician feedback on expected/misleading values is still needed; no review record is included."
+    "note": "The clinical view exists, but TEAM_TASKS says clinician feedback on expected/misleading values is still needed; no review record is included.",
+    "branch_ahead": 4,
+    "branch_behind": 12,
+    "branch_relation": "4 ahead / 12 behind main; reconcile"
+  },
+  {
+    "id": "uday-portal-shell",
+    "owner": "Uday Kumar Reddy Yarradoddi",
+    "task": "Complete the portal shell and sign-in screen",
+    "branch": "feature/portal-shell",
+    "status": "In progress",
+    "files": [
+      "web/index.html",
+      "web/css/app.css",
+      "web/js/app.js",
+      "web/js/login.js",
+      "web/js/ui.js",
+      "docs/DEMO_GUIDE.md",
+      "docs/LIMITATIONS.md",
+      "docs/PLAN_AND_DISCUSSION.md"
+    ],
+    "note": "Historical work split assigns portal shell/sign-in to Uday. Branch comparison on 2026-11-29: 2 commits ahead and 47 behind main.",
+    "branch_ahead": 2,
+    "branch_behind": 47,
+    "branch_relation": "2 ahead / 47 behind main; reconcile"
   }
 ]
 </script><script>
-const tasks=JSON.parse(document.getElementById('seed').textContent),stages=['Done','In progress','Next sprint'],key='pranasync-task-stage-v3',repo='https://github.com/tanu-1309/PranaSync';let edits={};try{edits=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}const people=[...new Set(tasks.map(t=>t.owner))];people.forEach(n=>{let o=document.createElement('option');o.value=n;o.textContent=n;document.getElementById('who').append(o)});function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function st(t){return edits[t.id]||t.status}function getRows(){let q=document.getElementById('q').value.toLowerCase(),who=document.getElementById('who').value,s=document.getElementById('sf').value;return tasks.filter(t=>(!q||JSON.stringify(t).toLowerCase().includes(q))&&(!who||who===t.owner)&&(!s||s===st(t)))}function render(){let rows=getRows(),counts=stages.map(s=>rows.filter(t=>st(t)===s).length);document.getElementById('stats').innerHTML=[['Teammates',people.length],['Distinct tasks',rows.length],['Done',counts[0]],['In progress',counts[1]],['Next sprint',counts[2]]].map(x=>'<div class="stat"><strong>'+x[1]+'</strong>'+x[0]+'</div>').join('');let html='';stages.forEach(s=>{let group=rows.filter(t=>st(t)===s);html+='<section class="stage"><h2>'+s+' <span class="muted">('+group.length+')</span></h2>';if(!group.length){html+='<p>No matching work items.</p></section>';return}html+='<div class="tablebox"><table><thead><tr><th>Task / output</th><th>Teammate</th><th>Branch</th><th>Progress</th><th>Files in ZIP</th><th>Assignment / verification notes</th></tr></thead><tbody>';group.forEach(t=>{let fs=(t.files||[]).map(f=>'<li>'+esc(f)+(f.startsWith('team_bundles/')?' <span class="muted">(bundle path)</span>':'')+'</li>').join('');html+='<tr><td class="task">'+esc(t.task)+'</td><td>'+esc(t.owner)+'</td><td>'+(t.branch?'<a target="_blank" rel="noopener" href="'+repo+'/tree/'+encodeURI(t.branch)+'">'+esc(t.branch)+'</a>':'<span class="muted">No branch recorded in archive</span>')+'</td><td><select class="stageedit" data-id="'+esc(t.id)+'">'+stages.map(x=>'<option'+(st(t)===x?' selected':'')+'>'+x+'</option>').join('')+'</select></td><td><details class="files"><summary>'+t.files.length+' file path(s)</summary><ul>'+fs+'</ul></details></td><td class="note">'+esc(t.note)+'</td></tr>'});html+='</tbody></table></div></section>'});document.getElementById('lists').innerHTML=html;document.querySelectorAll('.stageedit').forEach(x=>x.onchange=()=>{edits[x.dataset.id]=x.value;localStorage.setItem(key,JSON.stringify(edits));render()})}['q','who','sf'].forEach(id=>document.getElementById(id).addEventListener(id==='q'?'input':'change',render));document.getElementById('reset').onclick=()=>{edits={};localStorage.removeItem(key);render()};document.getElementById('export').onclick=()=>{let cols=['task','owner','branch','status','files','note'],quote=x=>'"'+String(x||'').replace(/"/g,'""')+'"',csv=[cols.join(','),...getRows().map(t=>cols.map(c=>quote(c==='status'?st(t):Array.isArray(t[c])?t[c].join('; '):t[c])).join(','))].join('\r\n'),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='pranasync-work-items.csv';a.click();URL.revokeObjectURL(a.href)};render();
+const tasks=JSON.parse(document.getElementById('seed').textContent),stages=['Done','In progress','Next sprint'],key='pranasync-task-stage-v3',repo='https://github.com/tanu-1309/PranaSync';let edits={};try{edits=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}const people=[...new Set(tasks.map(t=>t.owner))];people.forEach(n=>{let o=document.createElement('option');o.value=n;o.textContent=n;document.getElementById('who').append(o)});function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function st(t){return edits[t.id]||t.status}function getRows(){let q=document.getElementById('q').value.toLowerCase(),who=document.getElementById('who').value,s=document.getElementById('sf').value;return tasks.filter(t=>(!q||JSON.stringify(t).toLowerCase().includes(q))&&(!who||who===t.owner)&&(!s||s===st(t)))}function render(){let rows=getRows(),counts=stages.map(s=>rows.filter(t=>st(t)===s).length);document.getElementById('stats').innerHTML=[['Teammates',people.length],['Distinct tasks',rows.length],['Done',counts[0]],['In progress',counts[1]],['Next sprint',counts[2]]].map(x=>'<div class="stat"><strong>'+x[1]+'</strong>'+x[0]+'</div>').join('');let html='';stages.forEach(s=>{let group=rows.filter(t=>st(t)===s);html+='<section class="stage"><h2>'+s+' <span class="muted">('+group.length+')</span></h2>';if(!group.length){html+='<p>No matching work items.</p></section>';return}html+='<div class="tablebox"><table><thead><tr><th>Task / output</th><th>Teammate</th><th>Branch</th><th>Progress</th><th>Files in ZIP</th><th>Assignment / verification notes</th></tr></thead><tbody>';group.forEach(t=>{let fs=(t.files||[]).map(f=>'<li>'+esc(f)+(f.startsWith('team_bundles/')?' <span class="muted">(bundle path)</span>':'')+'</li>').join('');html+='<tr><td class="task">'+esc(t.task)+'</td><td>'+esc(t.owner)+'</td><td>'+(t.branch?'<a target="_blank" rel="noopener" href="'+repo+'/tree/'+encodeURI(t.branch)+'">'+esc(t.branch)+'</a><br><small class="muted">'+esc(t.branch_relation)+'</small>':'<span class="muted">No branch recorded in archive</span>')+'</td><td><select class="stageedit" data-id="'+esc(t.id)+'">'+stages.map(x=>'<option'+(st(t)===x?' selected':'')+'>'+x+'</option>').join('')+'</select></td><td><details class="files"><summary>'+t.files.length+' file path(s)</summary><ul>'+fs+'</ul></details></td><td class="note">'+esc(t.note)+'</td></tr>'});html+='</tbody></table></div></section>'});document.getElementById('lists').innerHTML=html;document.querySelectorAll('.stageedit').forEach(x=>x.onchange=()=>{edits[x.dataset.id]=x.value;localStorage.setItem(key,JSON.stringify(edits));render()})}['q','who','sf'].forEach(id=>document.getElementById(id).addEventListener(id==='q'?'input':'change',render));document.getElementById('reset').onclick=()=>{edits={};localStorage.removeItem(key);render()};document.getElementById('export').onclick=()=>{let cols=['task','owner','branch','status','files','note'],quote=x=>'"'+String(x||'').replace(/"/g,'""')+'"',csv=[cols.join(','),...getRows().map(t=>cols.map(c=>quote(c==='status'?st(t):Array.isArray(t[c])?t[c].join('; '):t[c])).join(','))].join('\r\n'),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='pranasync-work-items.csv';a.click();URL.revokeObjectURL(a.href)};render();
 </script></main></body></html>
+
+
 
 
 
